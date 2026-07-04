@@ -1,0 +1,17 @@
+build/
+build-*/
+install/
+*.o
+*.so
+*.so.*
+*.a
+*.dylib
+*.pyc
+*.swp
+.*.swp
+__pycache__/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
